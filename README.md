@@ -1,4 +1,6 @@
   #########################​ NYC Airbnb Market Analysis
+
+  
 ​An end-to-end data analytics project exploring the New York City housing market using a full-stack data pipeline.
 ​                             Tech Stack
 ​Language: Python (Pandas, NumPy, Matplotlib, Seaborn)
